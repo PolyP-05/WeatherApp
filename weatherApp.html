@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Väder</title>
+    <link rel="stylesheet" href="weatherApp.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:opsz,wght@18..144,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@200&family=PT+Serif:wght@700&family=Roboto+Condensed:wght@500&family=Roboto+Slab&family=Ubuntu&family=Zain&display=swap"
+        rel="stylesheet">
+
+<body>
+    <!--Navbar Section-->
+    <div class="navbar">
+        <div class="navbar-container">
+            <div class="logo-container">
+                <img class="logo-png" src="PIC/Logo.png">
+                <div class="siteName">
+                    <h1 class="logo-text">Väder</h1>
+                </div>
+            </div>
+            <div class="toolbar">
+                <div class="search">
+                    <button><i class="fa fa-search"></i></button>
+                    <input type="text" id="searchBox" placeholder="Search city..." />
+                </div>
+            </div>
+            <div class="setting-icon">
+                <img class="settingIcon" src="PIC/setting.png">
+            </div>
+            <div class="profile-icon">
+                <img class="profileIcon" src="PIC/profile.png">
+            </div>
+        </div>
+    </div>
+
+    <!--Current Weather-->
+    <div class="currentWeather">
+        <div class="map">
+            <div class="location">
+                <i class="fa-solid fa-location-dot" style="color: #ffffff;"></i>
+            </div>
+            <div class="placeName">
+                <h1 class="place">Stockholm</h1>
+            </div>
+            <div class="comma">
+                <h1>,</h1>
+            </div>
+            <div class="countryName">
+                <h1 class="country">Sweden</h1>
+            </div>
+        </div>
+        <div class="tempInfo">
+            <h1 class="temp">18°</h1>
+        </div>
+        <div class="weather">
+            <h3 class="weatherType">Clear Sky</h3>
+        </div>
+        <div class="bottomMap">
+            <div class="arrowUp">
+                <i class="fa-solid fa-arrow-up"></i>
+            </div>
+            <div class="maxTemp-Info">
+                <h6 class="maxTemp">20°</h6>
+            </div>
+            <div class="arrowDown">
+                <i class="fa-solid fa-arrow-down"></i>
+                <div class="minTemp-Info">
+                    <h6 class="minTemp">16°</h6>
+                </div>
+            </div>
+            <div class="thermometerIcon">
+                <i class="fa-solid fa-temperature-full"></i>
+            </div>
+            <div class="feelsSection">
+                <h6 class="feels">Feels Like <span class="feelsLikeValue">19°</span></h6>
+            </div>
+        </div>
+        <div class="weatherIcon">
+            <img class="weatherPng" src="PIC/clouds.png">
+        </div>
+        <div class="day">
+            <h3 class="dayInfo">Monday, 12:00 PM</h3>
+        </div>
+    </div>
+
+    <!--Hourly Forecast-->
+    <div class="hourlyHeading">
+        <h1>Hourly Forecast</h1>
+    </div>
+    <div class="hourlyBox">
+        <div class="now">
+            <h3 class="hourlyTimeNow">Now</h3>
+            <img class="hourlyWeatherPngNow" src="PIC/clear.png">
+            <h3 class="hourlyTempNow">18°</h3>
+        </div>
+        <div class="hour1">
+            <h3 class="hourlyTime1">13:00</h3>
+            <img class="hourlyWeatherPng1" src="PIC/clouds.png">
+            <h3 class="hourlyTemp1">17°</h3>
+        </div>
+        <div class="hour2">
+            <h3 class="hourlyTime2">14:00</h3>
+            <img class="hourlyWeatherPng2" src="PIC/rain.png">
+            <h3 class="hourlyTemp2">16°</h3>
+        </div>
+        <div class="hour3">
+            <h3 class="hourlyTime3">15:00</h3>
+            <img class="hourlyWeatherPng3" src="PIC/fog.png">
+            <h3 class="hourlyTemp3">15°</h3>
+        </div>
+        <div class="hour4">
+            <h3 class="hourlyTime4">16:00</h3>
+            <img class="hourlyWeatherPng4" src="PIC/clouds.png">
+            <h3 class="hourlyTemp4">16°</h3>
+        </div>
+        <div class="hour5">
+            <h3 class="hourlyTime5">17:00</h3>
+            <img class="hourlyWeatherPng5" src="PIC/clear.png">
+            <h3 class="hourlyTemp5">17°</h3>
+        </div>
+        <div class="hour6">
+            <h3 class="hourlyTime6">18:00</h3>
+            <img class="hourlyWeatherPng6" src="PIC/clouds.png">
+            <h3 class="hourlyTemp6">17°</h3>
+        </div>
+    </div>
+
+    <!--Today's Highlight-->
+
+    <div class="highlightHeading">
+        <h1>Today's Highlights</h1>
+    </div>
+    <div class="highlightBox">
+        <div class="aqi-card">
+            <div class="aqi">
+                <h5 class="aqi-title">Air Quality <span class="aqiIcon"><i class="fa-solid fa-eye"></i></span></h5>
+            </div>
+            <div class="aqi-header">
+                <span class="aqi-value">2</span>
+                <span class="aqi-label">GOOD</span>
+            </div>
+            <div class="aqi-bar">
+                <div class="aqi-fill"></div>
+            </div>
+        </div>
+        <div class="windSpeed">
+            <h5 class="wind-speed-title">Wind Status<span class="windIcon"><i class="fa-solid fa-wind"></i></span>
+            </h5>
+            <h3 class="wind">10 km/h</h3>
+            <h1 class="dir">Direction: <span class="windDirection">NW</span></h1>
+        </div>
+        <div class="humidity">
+            <h5 class="humidityTitle">Humidity<span class="humidityIcon"><i class="fa-solid fa-droplet"></i></span>
+            </h5>
+            <h1 class="humidityTemp">78%</h1>
+            <h1 class="dew">Dew Point: <span class="dewPointTemp">12°</span></h1>
+        </div>
+        <div class="pressure">
+            <h5 class="pressure-title">Pressure<span class="pressureIcon"><i
+                        class="fa-solid fa-arrow-down-up-across-line"></i></h5>
+            <h1 class="pressureValue">1015 hPa</h1>
+        </div>
+        <div class="sunriseSunset">
+            <h4 class="SSheading">Sunrise & Sunset<span class="SSicon"><i class="fa-solid fa-sun"></i></span></h4>
+            <h5 class="Rise">Rise</h5>
+            <h1 class="sunriseTime">05:12 AM</h1>
+            <h5 class="vertical-line"></h5>
+            <h5 class="Set">Set</h5>
+            <h1 class="sunsetTime">08:45 PM</h1>
+        </div>
+    </div>
+
+    <!--7 Day Forecast-->
+
+    <div class="forecastBox">
+        <div class="forecastHeading">
+            <span class="forecastIcon"><i class="fa-solid fa-calendar-days"></i></span>
+            <h1 class="forecastTitle">7-Day Forecast</h1>
+        </div>
+        <div class="forecastDayToday">
+            <h3 class="forecastHeadingToday">day</h3>
+            <img class="forecastPngToday" src="PIC/clear.png">
+            <h3 class="forecastWeatherTypeToday">Sunny</h3>
+            <h3 class="forecastLowToday">18°</h3>
+            <h3 class="forecastHighToday">- 20°</h3>
+        </div>
+        <div class="forecastDay1">
+            <h3 class="forecastHeading1">Mon</h3>
+            <img class="forecastPng1" src="PIC/clear.png">
+            <h3 class="forecastWeatherType1">Sunny</h3>
+            <h3 class="forecastLow1">18°</h3>
+            <h3 class="forecastHigh1">- 20°</h3>
+        </div>
+        <div class="forecastDay2">
+            <h3 class="forecastHeading2">Tue</h3>
+            <img class="forecastPng2" src="PIC/clear.png">
+            <h3 class="forecastWeatherType2">Sunny </h3>
+            <h3 class="forecastLow2">18°</h3>
+            <h3 class="forecastHigh2">- 20°</h3>
+        </div>
+        <div class="forecastDay3">
+            <h3 class="forecastHeading3">Wed</h3>
+            <img class="forecastPng3" src="PIC/clear.png">
+            <h3 class="forecastWeatherType3">Sunny </h3>
+            <h3 class="forecastLow3">18°</h3>
+            <h3 class="forecastHigh3">- 20°</h3>
+        </div>
+        <div class="forecastDay4">
+            <h3 class="forecastHeading4">Thu</h3>
+            <img class="forecastPng4" src="PIC/clear.png">
+            <h3 class="forecastWeatherType4">Sunny </h3>
+            <h3 class="forecastLow4">18°</h3>
+            <h3 class="forecastHigh4"> - 20°</h3>
+        </div>
+        <div class="forecastDay5">
+            <h3 class="forecastHeading5">Fri</h3>
+            <img class="forecastPng5" src="PIC/clear.png">
+            <h3 class="forecastWeatherType5">Sunny </h3>
+            <h3 class="forecastLow5">18°</h3>
+            <h3 class="forecastHigh5">- 20°</h3>
+        </div>
+        <div class="forecastDay6">
+            <h3 class="forecastHeading6">Sat</h3>
+            <img class="forecastPng6" src="PIC/clear.png">
+            <h3 class="forecastWeatherType6">Sunny </h3>
+            <h3 class="forecastLow6">18°</h3>
+            <h3 class="forecastHigh6">- 20°</h3>
+        </div>
+    </div>
+    </div>
+    <script src="weatherApp.js">
+    </script>
+</body>
