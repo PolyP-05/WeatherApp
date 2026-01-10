@@ -5,6 +5,11 @@ body {
     background-size: 1536px 825px;
 }
 
+.container { 
+    width: 90%; 
+    margin: auto; 
+}
+
 .navbar-container {
     display: flex;
     flex: 4;
@@ -674,4 +679,5 @@ button {
 .forecastLow5,
 .forecastLow6 {
     margin-left: 60px;
+
 }
